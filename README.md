@@ -6,9 +6,8 @@ The site is a lightweight, static academic profile designed for GitHub Pages:
 
 ## Publishing
 
-Every push to `main` deploys the site through the GitHub Actions workflow in
-`.github/workflows/pages.yml`. The first deployment requires GitHub Pages to be
-enabled for this repository with **Build and deployment → Source: GitHub Actions**.
+GitHub Pages publishes the repository root from `main`. Every push to `main`
+triggers a site rebuild; no site generator or build step is required.
 
 ## Adding research materials
 
