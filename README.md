@@ -4,6 +4,9 @@ The site is a lightweight, static academic profile designed for GitHub Pages:
 
 **https://kapilwave.github.io**
 
+The dedicated research profile is published at
+**https://kapilwave.github.io/research.html** and is linked from the main page.
+
 ## Publishing
 
 GitHub Pages publishes the repository root from `main`. Every push to `main`
