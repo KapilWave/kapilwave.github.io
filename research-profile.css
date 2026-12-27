@@ -15,20 +15,19 @@
 .profile-lede { max-width: 575px; margin-bottom: 25px; color: #c1cbd2; font-size: 17px; line-height: 1.8; }
 .profile-actions { display: flex; align-items: center; gap: 24px; }
 .profile-status { margin: 27px 0 0; color: #aab8bf; font-size: 11px; }
-.profile-visual { position: relative; width: min(100%, 390px); aspect-ratio: 1; justify-self: end; display: grid; place-items: center; }
+.profile-visual { position: relative; width: min(100%, 390px); height: 410px; justify-self: end; display: grid; place-items: center; }
 .visual-ring { position: absolute; inset: 7%; border: 1px solid rgba(117, 212, 205, .34); border-radius: 50%; }
 .visual-ring-one::before, .visual-ring-one::after, .visual-ring-two::before { position: absolute; border: 1px solid rgba(224, 189, 114, .3); border-radius: 50%; content: ""; }
 .visual-ring-one::before { inset: 13%; }
 .visual-ring-one::after { inset: 27%; border-color: rgba(117, 212, 205, .3); }
 .visual-ring-two { inset: 0; border-color: rgba(117, 212, 205, .15); transform: rotate(35deg) scaleX(.68); }
 .visual-ring-two::before { inset: 12%; border-color: rgba(117, 212, 205, .15); }
-.visual-center { z-index: 1; width: 92px; height: 92px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(117, 212, 205, .55); border-radius: 50%; background: rgba(18, 40, 67, .76); color: #e5efed; font-family: var(--font-display); font-size: 18px; font-weight: 700; box-shadow: 0 0 35px rgba(88, 209, 197, .12); }
-.visual-center span { color: var(--gold); font-size: 13px; }
+.profile-portrait { position: relative; z-index: 1; width: min(78%, 300px); height: 365px; border: 4px solid rgba(117, 212, 205, .8); border-radius: 48% 48% 12% 12%; object-fit: cover; object-position: center top; filter: saturate(.88) contrast(1.03); box-shadow: 0 0 0 7px rgba(88, 209, 197, .12), 0 20px 55px rgba(0, 0, 0, .28); clip-path: inset(0 0 2.5% round 48% 48% 12% 12%); }
 .visual-node { position: absolute; z-index: 2; padding: 6px 9px; border: 1px solid rgba(206, 220, 222, .28); background: #183c55; color: #c5d2d4; font-size: 10px; letter-spacing: .3px; }
-.node-structure { top: 13%; left: 32%; }
-.node-function { top: 38%; right: -2%; }
-.node-clinical { right: 14%; bottom: 16%; }
-.node-connectivity { bottom: 26%; left: -5%; }
+.node-structure { top: 13%; left: 0; }
+.node-function { top: 39%; right: 0; }
+.node-clinical { right: 0; bottom: 14%; }
+.node-connectivity { bottom: 24%; left: 0; }
 .profile-index { position: absolute; right: 6.5vw; bottom: 25px; color: #9aabb5; font-size: 10px; letter-spacing: 1.2px; }
 .profile-document { padding-top: 70px; padding-bottom: 76px; }
 .document-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 25px; }
@@ -81,7 +80,8 @@
 
 @media (max-width: 800px) {
   .profile-hero { grid-template-columns: 1fr .65fr; padding-inline: 7vw; }
-  .profile-visual { width: 100%; }
+  .profile-visual { width: min(100%, 350px); height: 380px; justify-self: center; }
+  .profile-portrait { width: min(78%, 275px); height: 340px; }
   .profile-intro-grid { gap: 5vw; }
   .direction-card { grid-template-columns: 145px 1fr; gap: 22px; }
   .workflow-section { gap: 5vw; }
@@ -92,7 +92,8 @@
   .profile-lede { font-size: 15px; }
   .profile-actions { align-items: flex-start; flex-direction: column; gap: 15px; }
   .profile-status { max-width: 360px; font-size: 10px; }
-  .profile-visual { width: min(86%, 300px); justify-self: center; margin: 28px auto 0; }
+  .profile-visual { width: min(100%, 350px); height: 380px; justify-self: center; margin: 28px auto 0; }
+  .profile-portrait { width: min(78%, 275px); height: 340px; }
   .profile-index { right: 7vw; bottom: 17px; }
   .profile-document { padding-top: 56px; padding-bottom: 60px; }
   .document-heading { align-items: flex-start; flex-direction: column; gap: 16px; }
